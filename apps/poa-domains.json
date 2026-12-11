@@ -21,7 +21,7 @@
       ]
     },
     "paramsSha256": {
-      "value": "21c8f4752210a7a48c79d1d655514ca66b85c1323827219f6bbe240befb2316e",
+      "value": "0c2c310878986bacf01d8906df8d6abf9146b0cbf774f41ff11fdcfbda446189",
       "onMismatch": "needs-update",
       "files": [
         "cloudflare/escrow-network.ts (MAINNET_PARAMS_SHA256)",
