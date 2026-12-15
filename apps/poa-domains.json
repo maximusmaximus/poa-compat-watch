@@ -13,7 +13,7 @@
       ]
     },
     "engineSha256": {
-      "value": "ee8855656c83f01f4600a471df70688150f4485b7195045bab5f20dfa26b5790",
+      "value": "265e4ba5cd6b4b0f31f2e5e0c703239b082f971d048126f926dba6e5e1b37788",
       "onMismatch": "needs-update",
       "files": [
         "cloudflare/escrow-network.ts (MAINNET_ENGINE_SHA256)",
