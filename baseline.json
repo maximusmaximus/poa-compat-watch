@@ -1,9 +1,9 @@
 {
   "source": "https://minepoa.com",
   "chainId": "poa-mainnet-1",
-  "engineSha256": "ee8855656c83f01f4600a471df70688150f4485b7195045bab5f20dfa26b5790",
+  "engineSha256": "265e4ba5cd6b4b0f31f2e5e0c703239b082f971d048126f926dba6e5e1b37788",
   "paramsSha256": "b152150853616683955b4ded129f6089413f49c6665b97585709805bf71ab84f",
-  "clientBundleSha256": "ee8855656c83f01f4600a471df70688150f4485b7195045bab5f20dfa26b5790",
+  "clientBundleSha256": "265e4ba5cd6b4b0f31f2e5e0c703239b082f971d048126f926dba6e5e1b37788",
   "clientBundleUrls": [
     "/chain/poa-mainnet-1/client/poa.mjs",
     "/client/poa.mjs"
