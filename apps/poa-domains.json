@@ -17,7 +17,9 @@
       "onMismatch": "needs-update",
       "files": [
         "cloudflare/escrow-network.ts (MAINNET_ENGINE_SHA256)",
-        "wrangler.jsonc (POA_ESCROW_ENGINE_SHA256)"
+        "wrangler.jsonc (POA_ESCROW_ENGINE_SHA256)",
+        "wrangler.staging.jsonc (POA_ESCROW_ENGINE_SHA256)",
+        "cloudflare/test/quote-live-runtime.mjs (engineSha)"
       ]
     },
     "paramsSha256": {
@@ -25,7 +27,9 @@
       "onMismatch": "needs-update",
       "files": [
         "cloudflare/escrow-network.ts (MAINNET_PARAMS_SHA256)",
-        "wrangler.jsonc (POA_ESCROW_PARAMS_SHA256)"
+        "wrangler.jsonc (POA_ESCROW_PARAMS_SHA256)",
+        "wrangler.staging.jsonc (POA_ESCROW_PARAMS_SHA256)",
+        "cloudflare/test/quote-live-runtime.mjs (paramsSha)"
       ]
     }
   },
